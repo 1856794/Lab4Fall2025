@@ -1,0 +1,7 @@
+Enter a number, a space, and C or F: 100 V
+Enter C or F: F
+Your temp in celsius is 37.8 Enter yes to calculate another temp: yes
+Enter a number, a space, and C or F: 212 F
+Your temp in celsius is 100.0 Enter yes to calculate another temp: yes
+Enter a number, a space, and C or F: 0 C
+Your temp in Fahrenheit is 32.0 Enter yes to calculate another temp: no

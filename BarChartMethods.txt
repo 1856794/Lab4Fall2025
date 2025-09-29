@@ -1,0 +1,8 @@
+Number 1 is: 920
+Number 2 is: 380
+Number 3 is: 40
+
+NUMBER BAR CHART
+Number 1: *********
+Number 2: ***
+Number 3: <100 no stars
